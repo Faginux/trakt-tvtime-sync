@@ -1,0 +1,22 @@
+services:
+  trakt-tvtime-sync:
+    build: .
+    # image: ghcr.io/YOUR_GITHUB_USERNAME/trakt-tvtime-sync:latest  # uncomment if using pre-built image
+    container_name: trakt-tvtime-sync
+    restart: unless-stopped
+    environment:
+      # ── Trakt ─────────────────────────────────────────────────────────────
+      - TRAKT_CLIENT_ID=YOUR_TRAKT_CLIENT_ID       # From trakt.tv/oauth/applications
+      - TRAKT_USERNAME=YOUR_TRAKT_USERNAME
+
+      # ── TVTime ────────────────────────────────────────────────────────────
+      - TVTIME_USERNAME=YOUR_TVTIME_USERNAME_OR_EMAIL
+      - TVTIME_PASSWORD=YOUR_TVTIME_PASSWORD
+
+      # ── Behaviour ─────────────────────────────────────────────────────────
+      - SYNC_INTERVAL=1800        # Sync interval in seconds (default: 30 minutes)
+      - TRACK_MOVIES=true         # Set to false to skip movies
+      - INITIAL_LOOKBACK_HOURS=24 # On first run, how far back to look (hours)
+      - TZ=Europe/Rome            # Your timezone
+    volumes:
+      - ./data:/data              # Persistent state file (last sync timestamp + episode ID cache)

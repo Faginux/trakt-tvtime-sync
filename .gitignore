@@ -1,0 +1,18 @@
+# Environment / secrets
+.env
+
+# Runtime state (contains your watch history timestamps — keep local)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Docker build artifacts
+*.tar
+
+# Editor
+.vscode/
+.idea/
+*.swp
