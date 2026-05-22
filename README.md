@@ -50,7 +50,7 @@ Uses the TVTime mobile API (`https://api2.tozelabs.com/v2`), the same endpoint u
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/trakt-tvtime-sync
+git clone https://github.com/Faginux/trakt-tvtime-sync
 cd trakt-tvtime-sync
 
 cp .env.example .env
