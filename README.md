@@ -7,6 +7,7 @@
 > Looking for a replacement? Consider:
 > - **[Trakt](https://trakt.tv)** — the tracker this tool already reads from. Full watch-history tracking on its own, no TV Time required.
 > - **[Movie Paradise](https://movieparadise.app)** — a tracker/diary for movies & TV shows that supports importing your history straight from TV Time. ⚠️ Make sure the domain is exactly `movieparadise.app` — similarly-named domains are unrelated and not affiliated with this app.
+> - **[Yamtrack](https://github.com/FuzzyGrim/Yamtrack)** — a self-hosted alternative: tracks movies, TV, anime, manga, games and books on your own server, no third-party service involved.
 >
 > The code below is left as-is for reference.
 
