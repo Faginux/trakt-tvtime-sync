@@ -1,5 +1,17 @@
 # trakt-tvtime-sync
 
+> ## ⚠️ Deprecated — TV Time has shut down
+>
+> As of July 15, 2026, [TV Time has shut down](https://tvtime.com) (see [coverage with date](https://www.macrumors.com/2026/07/02/show-tracking-app-tv-time-shutting-down/)). This project has nothing left to sync to — **it is archived and unmaintained.**
+>
+> Looking for a replacement? Consider:
+> - **[Trakt](https://trakt.tv)** — the tracker this tool already reads from. Full watch-history tracking on its own, no TV Time required.
+> - **[Movie Paradise](https://movieparadise.app)** — a tracker/diary for movies & TV shows that supports importing your history straight from TV Time. ⚠️ Make sure the domain is exactly `movieparadise.app` — similarly-named domains are unrelated and not affiliated with this app.
+>
+> The code below is left as-is for reference.
+
+---
+
 A Docker container that automatically syncs your [Trakt.tv](https://trakt.tv) watch history to [TVTime](https://tvtime.com) every 30 minutes (configurable).
 
 Inspired by and designed to complement [zggis/plex-tvtime](https://github.com/Zggis/plex-tvtime) — use that for Plex → TVTime scrobbling, and this for Netflix/Prime/streaming → TVTime via Trakt.
